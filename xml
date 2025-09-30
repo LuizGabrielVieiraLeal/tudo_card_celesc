@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<nfse>
+<nf>
+<valor_total>39,90</valor_total>
+</nf>
+<prestador>
+<cpfcnpj>17565505000104</cpfcnpj>
+<cidade>8327</cidade>
+</prestador>
+<tomador>
+<endereco_informado>1</endereco_informado>
+<tipo>F</tipo>
+<identificador>34564</identificador>
+<estado>SC</estado>
+<cpfcnpj>38154170906</cpfcnpj>
+<nome_razao_social>WALMOR CABRAL E SILVA</nome_razao_social>
+<logradouro>rua do centro</logradouro>
+<email>seminformacao@gmail.com</email>
+<numero_residencia>0</numero_residencia>
+<complemento>0</complemento>
+<bairro>Centro</bairro>
+<cidade>8233</cidade>
+<cep>88110401</cep>
+<ddd_fone_comercial>479</ddd_fone_comercial>
+<fone_comercial>47992682516</fone_comercial>
+<ddd_fone_residencial>479</ddd_fone_residencial>
+<fone_residencial>47992682516</fone_residencial>
+</tomador>
+<itens>
+<lista>
+<tributa_municipio_prestador>1</tributa_municipio_prestador>
+<codigo_local_prestacao_servico>8327</codigo_local_prestacao_servico>
+<codigo_item_lista_servico>1702</codigo_item_lista_servico>
+<descritivo>Prestação de serviços de teleatendimento e apoio administrativo</descritivo>
+<aliquota_item_lista_servico>3,00</aliquota_item_lista_servico>
+<situacao_tributaria>0</situacao_tributaria>
+<valor_tributavel>39,90</valor_tributavel>
+</lista>
+</itens>
+</nfse>
